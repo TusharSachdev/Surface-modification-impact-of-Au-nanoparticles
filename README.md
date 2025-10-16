@@ -101,4 +101,4 @@ Characterized data includes:
 
 ---
 
-**© 2013** — Project by *[Tushar Sachdev]*  
+**© 2013** — Project by *Tushar Sachdev*  
